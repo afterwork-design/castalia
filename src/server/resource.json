@@ -49,7 +49,7 @@
                 "name": "Tencent ISUX",
                 "description": "腾讯社交用户体验设计",
                 "url": "https://isux.tencent.com/",
-                "image": "https://isux.tencent.com/static/images/favicon.svg"
+                "image": "./images/site/tencent-isux.png"
             },
             {
                 "name": "A11Y Collective",
@@ -85,7 +85,7 @@
                 "name": "Project Gutenberg",
                 "description": "A library of over 75,000 free eBooks",
                 "url": "https://gutenberg.org/",
-                "image": "https://www.gutenberg.org/gutenberg/pg-logo-144x144.png"
+                "image": "./images/site/project-gutenberg.png"
             },
             {
                 "name": "每日新闻联播文字版",
@@ -163,7 +163,7 @@
                 "name": "Excalidraw",
                 "description": "手绘风格的在线白板工具",
                 "url": "https://excalidraw.com/",
-                "image": "https://docs.excalidraw.com/img/logo.svg"
+                "image": "./images/site/excalidraw.png"
             },
             {
                 "name": "EZ-Tree",
@@ -193,7 +193,7 @@
                 "name": "Magic Eraser",
                 "description": "快速消除图片中杂物的在线工具",
                 "url": "https://www.magiceraser.io/",
-                "image": "https://magicstudio.com/apple-touch-icon.png"
+                "image": "./images/site/magic-eraser.png"
             },
             {
                 "name": "Mixboard",
@@ -211,7 +211,7 @@
                 "name": "Pixel Motion",
                 "description": "像素画在线工具",
                 "url": "https://pixel-motion.yysuni.com/",
-                "image": "https://pixel-motion.yysuni.com/favicon.svg"
+                "image": "./images/site/pixel-motion.svg"
             },
             {
                 "name": "Polarr",
@@ -241,7 +241,7 @@
                 "name": "SPACE TYPE GENERATOR",
                 "description": "在线文字动画排版工具",
                 "url": "https://spacetypegenerator.com/",
-                "image": ""
+                "image": "./images/site/space-type-generator.svg"
             },
             {
                 "name": "Convert Case",
@@ -326,6 +326,12 @@
                 "url": "https://typeincube.com/",
                 "description": "把字母文本排列在立方体网格里",
                 "image": "./images/site/cube-type.png"
+            },
+            {
+                "name": "Lil' Pixel Icon",
+                "url": "https://www.figma.com/community/plugin/1398151700188059592/lil-pixel-icon",
+                "description": "绘制像素图标的 Figma 插件",
+                "image": "./images/site/lil-pixel-icon.png"
             }
         ]
     },
@@ -361,7 +367,7 @@
                 "name": "Glassmorphism Generator",
                 "description": "在线调节生成磨砂玻璃效果，可直接复制CSS",
                 "url": "https://hype4.academy/tools/glassmorphism-generator",
-                "image": "https://hype4.academy/_next/static/media/logo.b6977cf7.svg"
+                "image": "./images/site/glassmorphism-generator.svg"
             },
             {
                 "name": "Neumorphism",
@@ -391,7 +397,7 @@
                 "name": "bloub",
                 "description": "动画 SVG 头像",
                 "url": "https://bloub.vercel.app/",
-                "image": "https://bloub.vercel.app/favicon.ico"
+                "image": "./images/site/bloub.ico"
             },
             {
                 "name": "morphicons",
@@ -415,7 +421,7 @@
                 "name": "CallToInspiration",
                 "description": "UI/UX 设计资源",
                 "url": "https://calltoinspiration.com/",
-                "image": "https://calltoinspiration.com/favicon.ico"
+                "image": "./images/site/calltoinspiration.png"
             },
             {
                 "name": "Comsmos",
@@ -469,7 +475,7 @@
                 "name": "提示词填空器",
                 "url": "https://promptfill.tanshilong.com/",
                 "description": "提示词管理工具，提供多种预设",
-                "image": "https://promptfill.tanshilong.com/Logo_icon.svg"
+                "image": "./images/site/promptfill.svg"
             },
             {
                 "name": "美叶",
@@ -542,6 +548,18 @@
                 "url": "https://openstd.samr.gov.cn/bzgk//std/",
                 "description": "国标文件收录系统",
                 "image": "./images/site/sac.png"
+            },
+            {
+                "name": "Museum of Everything",
+                "url": "https://museumofeveryth.ing/",
+                "description": "日常物品博物馆",
+                "image": "./images/site/museum-of-everything.png"
+            },
+            {
+                "name": "Claude Monet",
+                "url": "https://monet.directory/#",
+                "description": "莫奈完整作品站",
+                "image": "./images/site/claude-monet.ico"
             }
         ]
     },
@@ -793,7 +811,7 @@
                 "name": "3dicons",
                 "description": "精美3D图标库，多种角度，多种配色",
                 "url": "https://3dicons.co/",
-                "image": "https://3dicons.co/logo_.png"
+                "image": "./images/site/3dicons.png"
             },
             {
                 "name": "Emoji表情大全",
@@ -811,7 +829,7 @@
                 "name": "LOGONEWS",
                 "description": "专注LOGO新闻和品牌设计咨询报道",
                 "url": "https://www.logonews.cn",
-                "image": "https://www.logonews.cn/favicon.ico"
+                "image": "./images/site/logonews.svg"
             },
             {
                 "name": "Logo Design Love",
@@ -829,7 +847,7 @@
                 "name": "Logoipsum",
                 "description": "多种风格的LOGO占位符",
                 "url": "https://logoipsum.com",
-                "image": "https://logoipsum.com/favicon.svg"
+                "image": "./images/site/logoipsum.svg"
             },
             {
                 "name": "macOS Icon Gallery",
@@ -847,7 +865,7 @@
                 "name": "Liquid Glass Icon",
                 "description": "AI 生成的常用软件的液态玻璃效果图标",
                 "url": "https://liquidglassicon.designstroll.space/",
-                "image": "https://liquidglassicon.designstroll.space/assets/img/favicon.png"
+                "image": "./images/site/liquid-glass-icon.png"
             },
             {
                 "name": "Space Exploration Logo Archive",
@@ -859,13 +877,31 @@
                 "name": "Lucide",
                 "url": "https://lucide.dev/",
                 "description": "开源图标库，简约，一致，线性风格",
-                "image": "https://lucide.dev/logo.light.svg"
+                "image": "./images/site/lucide.svg"
             },
             {
                 "name": "theSVG",
                 "description": "6000+ SVG 格式品牌 logo 库",
                 "url": "https://thesvg.org/",
                 "image": "./images/site/thesvg.png"
+            },
+            {
+                "name": "Energy Icons",
+                "url": "https://energyicons.com/",
+                "description": "能源、气候、基础设施开源图标库",
+                "image": "./images/site/energy-icons.png"
+            },
+            {
+                "name": "IconMCP",
+                "url": "https://iconmcp.com/",
+                "description": "Agent 创建的图标库，目标是100000个图标",
+                "image": "./images/site/iconmcp.svg"
+            },
+            {
+                "name": "Kubai Icons",
+                "url": "https://icons.kubai.design/icons/",
+                "description": "带悬停动效的开源图标库",
+                "image": "./images/site/kubai-icons.svg"
             }
         ]
     },
@@ -920,6 +956,12 @@
                 "description": "在线像素插画艺术平台",
                 "url": "https://www.pixilart.com/",
                 "image": "./images/site/pixilart.jpg"
+            },
+            {
+                "name": "Trazo",
+                "url": "https://trazo.akoder.xyz/",
+                "description": "蜡笔手绘风SVG贴纸库",
+                "image": "./images/site/trazo.png"
             }
         ]
     },
@@ -1033,7 +1075,7 @@
                 "name": "ColorFlow",
                 "description": "网格渐变色编辑器",
                 "url": "https://colorflow.ls.graphics/",
-                "image": "https://colorflow.ls.graphics/assets/app-logo-kOjbjqmu.png"
+                "image": "./images/site/colorflow.png"
             },
             {
                 "name": "Stroried Colors",
@@ -1093,7 +1135,7 @@
                 "name": "RESHOT",
                 "description": "免费图标、插图和照片，可商用",
                 "url": "https://www.reshot.com/",
-                "image": "https://www.reshot.com/build/reshot-logo--mark-f8dfafbc1cc8fbf4dfa0e2f210265735aefa6e32f883b5a1fe27fd94f84719b3.svg"
+                "image": "./images/site/reshot.png"
             },
             {
                 "name": "POND5",
@@ -1172,6 +1214,24 @@
                 "url": "https://www.zikuxq.com/font-list",
                 "description": "免费可商用字体在线平台",
                 "image": "./images/site/ziku-xingqiu.ico"
+            },
+            {
+                "name": "Paper Mono",
+                "url": "https://paper.design/mono",
+                "description": "Paper 出的一款等宽字体",
+                "image": "./images/site/paper-mono.ico"
+            },
+            {
+                "name": "Explore Google Fonts",
+                "url": "https://tfam.io/type",
+                "description": "根据氛围和字形探索 Google Fonts",
+                "image": "./images/site/explore-google-fonts.ico"
+            },
+            {
+                "name": "INITIALIS",
+                "url": "https://initialis.azlen.me/",
+                "description": "探索装饰性字母",
+                "image": "./images/site/initialis.ico"
             }
         ]
     },
@@ -1268,6 +1328,12 @@
                 "description": "构建 PDF、DOCX、XLSX、CSV 文档处理界面的开源 React 组件库",
                 "url": "https://www.extend.ai/ui",
                 "image": "./images/site/extend-ui.png"
+            },
+            {
+                "name": "SPEC-01/Hardware",
+                "url": "https://spec-01.vercel.app/",
+                "description": "硬件风格 Vercel UI SDK",
+                "image": "./images/site/spec-01.svg"
             }
         ]
     }
